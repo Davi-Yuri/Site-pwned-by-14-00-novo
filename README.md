@@ -4,4 +4,3 @@
 - Os 2 novos sobreviventes (ZeekyTheHBomb e giantsnake) anunciados para vir pro jogo foram adicionados a wiki
 - Os textos explicando qual é a atual posição deles no jogo (dentro, chegando, removidos e etc) foram trocados por banners
 
-link: https://davi-yuri.github.io/Site-pwned-by-14-00-novo/
